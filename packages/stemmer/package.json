@@ -16,6 +16,81 @@
       "interslavic-source": "./src/lunr.ts",
       "default": "./dist/lunr.js"
     },
+    "./be": {
+      "types": "./dist/be/index.d.ts",
+      "interslavic-source": "./src/be/index.ts",
+      "default": "./dist/be/index.js"
+    },
+    "./bg": {
+      "types": "./dist/bg/index.d.ts",
+      "interslavic-source": "./src/bg/index.ts",
+      "default": "./dist/bg/index.js"
+    },
+    "./cs": {
+      "types": "./dist/cs/index.d.ts",
+      "interslavic-source": "./src/cs/index.ts",
+      "default": "./dist/cs/index.js"
+    },
+    "./csb": {
+      "types": "./dist/csb/index.d.ts",
+      "interslavic-source": "./src/csb/index.ts",
+      "default": "./dist/csb/index.js"
+    },
+    "./dsb": {
+      "types": "./dist/dsb/index.d.ts",
+      "interslavic-source": "./src/dsb/index.ts",
+      "default": "./dist/dsb/index.js"
+    },
+    "./hsb": {
+      "types": "./dist/hsb/index.d.ts",
+      "interslavic-source": "./src/hsb/index.ts",
+      "default": "./dist/hsb/index.js"
+    },
+    "./mk": {
+      "types": "./dist/mk/index.d.ts",
+      "interslavic-source": "./src/mk/index.ts",
+      "default": "./dist/mk/index.js"
+    },
+    "./pl": {
+      "types": "./dist/pl/index.d.ts",
+      "interslavic-source": "./src/pl/index.ts",
+      "default": "./dist/pl/index.js"
+    },
+    "./rsk": {
+      "types": "./dist/rsk/index.d.ts",
+      "interslavic-source": "./src/rsk/index.ts",
+      "default": "./dist/rsk/index.js"
+    },
+    "./ru": {
+      "types": "./dist/ru/index.d.ts",
+      "interslavic-source": "./src/ru/index.ts",
+      "default": "./dist/ru/index.js"
+    },
+    "./sh": {
+      "types": "./dist/sh/index.d.ts",
+      "interslavic-source": "./src/sh/index.ts",
+      "default": "./dist/sh/index.js"
+    },
+    "./sk": {
+      "types": "./dist/sk/index.d.ts",
+      "interslavic-source": "./src/sk/index.ts",
+      "default": "./dist/sk/index.js"
+    },
+    "./sl": {
+      "types": "./dist/sl/index.d.ts",
+      "interslavic-source": "./src/sl/index.ts",
+      "default": "./dist/sl/index.js"
+    },
+    "./szl": {
+      "types": "./dist/szl/index.d.ts",
+      "interslavic-source": "./src/szl/index.ts",
+      "default": "./dist/szl/index.js"
+    },
+    "./uk": {
+      "types": "./dist/uk/index.d.ts",
+      "interslavic-source": "./src/uk/index.ts",
+      "default": "./dist/uk/index.js"
+    },
     "./package.json": "./package.json"
   },
   "files": [

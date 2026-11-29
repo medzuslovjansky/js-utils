@@ -66,6 +66,18 @@ yarn workspace @interslavic/dev-stembench learn
 yarn workspace @interslavic/dev-stembench stopwords
 ```
  
+## Other Slavic Languages
+
+```js
+import { stem } from '@interslavic/stemmer/ru';
+
+stem('Новым') === stem('новый'); // true
+```
+
+Entry points: `/ru` `/uk` `/be` `/rsk` `/pl` `/cs` `/sk` `/sl` `/sh` `/bg` `/mk` `/hsb` `/dsb` `/csb` `/szl`. Each exports `stem(word)` and `fold(word)`.
+
+Contains data derived from Wiktionary (CC BY-SA 4.0).
+
 ## Exports
  
 `fold(word)` and `stem(word)` for direct usage, plus `trimmer`, `stemmer`, `stopWordFilter`, and `SEPARATOR` for custom pipelines.
