@@ -11,6 +11,8 @@
     "test": "yarn workspaces foreach -A --topological-dev run test",
     "test:coverage": "yarn workspaces foreach -A --topological-dev run test:coverage",
     "lint": "yarn workspaces foreach -A --topological-dev run lint",
+    "ci": "yarn lint && yarn build && yarn test:coverage",
+    "test:update": "UPDATE_SNAPSHOT=1 yarn test",
     "prepare": "husky"
   },
   "devDependencies": {

@@ -7,7 +7,7 @@ import zlib from 'node:zlib';
 
 import { FlavorisationBCP47, transliterate } from '@interslavic/translit';
 
-import { diff, read as readParadigms } from './golden.ts';
+import { diff, generate } from './golden.ts';
 
 /**
  * The guard around `transliterate(text, lang, <third argument>)`, taken before
@@ -44,13 +44,18 @@ const PROBE_CODES = [
 const FIXTURES = path.join(import.meta.dirname, '__fixtures__');
 const update = Boolean(process.env.UPDATE_SNAPSHOT);
 
+// Built from the paradigms themselves, not from the saved golden: after a
+// change to them this file then fails in the same run as `golden.test.ts`,
+// and one UPDATE_SNAPSHOT run rewrites both.
+let cached: string[] | undefined;
 function forms(): string[] {
+  if (cached) return cached;
   const out = new Set<string>();
-  for (const line of readParadigms().split('\n').slice(1)) {
+  for (const line of generate().split('\n').slice(1)) {
     const form = line.split('\t')[2];
     if (form) out.add(form);
   }
-  return [...out];
+  return (cached = [...out]);
 }
 
 function check(file: string, actual: string, gzip = false) {
