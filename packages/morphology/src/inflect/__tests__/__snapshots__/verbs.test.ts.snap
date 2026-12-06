@@ -132,6 +132,12 @@ běše	byti	AUX	v.aux. ipf.	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Style=Arch|
 běhmo	byti	AUX	v.aux. ipf.	Aspect=Imp|Mood=Ind|Number=Plur|Person=1|Style=Arch|Tense=Past|VerbForm=Fin
 běste	byti	AUX	v.aux. ipf.	Aspect=Imp|Mood=Ind|Number=Plur|Person=2|Style=Arch|Tense=Past|VerbForm=Fin
 běhų	byti	AUX	v.aux. ipf.	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Style=Arch|Tense=Past|VerbForm=Fin
+byh	byti	AUX	v.aux. ipf.	Aspect=Imp|Mood=Cnd|Number=Sing|Person=1|VerbForm=Fin
+bys	byti	AUX	v.aux. ipf.	Aspect=Imp|Mood=Cnd|Number=Sing|Person=2|VerbForm=Fin
+by	byti	AUX	v.aux. ipf.	Aspect=Imp|Mood=Cnd|Number=Sing|Person=3|VerbForm=Fin
+byhmo	byti	AUX	v.aux. ipf.	Aspect=Imp|Mood=Cnd|Number=Plur|Person=1|VerbForm=Fin
+byste	byti	AUX	v.aux. ipf.	Aspect=Imp|Mood=Cnd|Number=Plur|Person=2|VerbForm=Fin
+by	byti	AUX	v.aux. ipf.	Aspect=Imp|Mood=Cnd|Number=Plur|Person=3|VerbForm=Fin
 bųď	byti	AUX	v.aux. ipf.	Aspect=Imp|Mood=Imp|Number=Sing|Person=2|VerbForm=Fin
 bųďmo	byti	AUX	v.aux. ipf.	Aspect=Imp|Mood=Imp|Number=Plur|Person=1|VerbForm=Fin
 bųďte	byti	AUX	v.aux. ipf.	Aspect=Imp|Mood=Imp|Number=Plur|Person=2|VerbForm=Fin
