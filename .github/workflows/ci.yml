@@ -40,7 +40,9 @@ jobs:
       # here rather than on a dashboard nobody opens.
       - name: Test
         id: test
-        run: yarn test:coverage
+        # `shell: bash` is what turns on pipefail: without it `tee` hides a failure.
+        shell: bash
+        run: yarn test:coverage 2>&1 | tee test.log
         continue-on-error: true
 
       # Replaces the old allure + surge.sh publication: the reporter in
@@ -66,7 +68,10 @@ jobs:
 
       - name: Abort if tests failed
         if: steps.test.outcome == 'failure'
-        run: exit 1
+        run: |
+          # Name the failing tests in the run summary instead of leaving them in the log.
+          grep -hE '(✖|FAIL) ' test.log | grep -v 'failing tests' | sort -u | sed 's/^/::error::/' || true
+          exit 1
 
       - name: Deploy to GH pages
         uses: peaceiris/actions-gh-pages@v4

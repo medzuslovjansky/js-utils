@@ -20,7 +20,10 @@ Each package README has installation and examples. ESM only, Node 20+.
 
 ## Working on it
 
-`yarn install`, `yarn build`, `yarn test`. Development requires Node 22.18+
+`yarn install`, `yarn build`, `yarn test`. `yarn ci` runs what CI runs (lint,
+build, tests with coverage): run it before pushing, because `yarn test` does not
+type-check. After a deliberate change to what the packages produce,
+`yarn test:update` rewrites the golden fixtures; read the diff. Development requires Node 22.18+
 to run TypeScript sources directly through Node type stripping. Published
 packages support Node 20+.
 
