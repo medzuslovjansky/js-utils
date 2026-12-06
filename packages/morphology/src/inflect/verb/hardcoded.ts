@@ -250,6 +250,30 @@ export const VERB_HARDCODED_PARADIGMS: Record<string, Paradigm> = {
         },
       },
       {
+        token: 'byh',
+        feats: { Mood: 'Cnd', Number: 'Sing', Person: '1', VerbForm: 'Fin' },
+      },
+      {
+        token: 'bys',
+        feats: { Mood: 'Cnd', Number: 'Sing', Person: '2', VerbForm: 'Fin' },
+      },
+      {
+        token: 'by',
+        feats: { Mood: 'Cnd', Number: 'Sing', Person: '3', VerbForm: 'Fin' },
+      },
+      {
+        token: 'byhmo',
+        feats: { Mood: 'Cnd', Number: 'Plur', Person: '1', VerbForm: 'Fin' },
+      },
+      {
+        token: 'byste',
+        feats: { Mood: 'Cnd', Number: 'Plur', Person: '2', VerbForm: 'Fin' },
+      },
+      {
+        token: 'by',
+        feats: { Mood: 'Cnd', Number: 'Plur', Person: '3', VerbForm: 'Fin' },
+      },
+      {
         token: 'bųď',
         feats: { Mood: 'Imp', Number: 'Sing', Person: '2', VerbForm: 'Fin' },
       },

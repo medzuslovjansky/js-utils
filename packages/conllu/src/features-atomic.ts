@@ -69,7 +69,7 @@ export type Aspect = 'Imp' | 'Iter' | 'Perf';
 
 export type Voice = 'Act' | 'Pass';
 
-export type Mood = 'Ind' | 'Imp' | 'Cond';
+export type Mood = 'Ind' | 'Imp' | 'Cnd';
 
 export type VerbForm = 'Inf' | 'Fin' | 'Conv' | 'Part' | 'Vnoun';
 

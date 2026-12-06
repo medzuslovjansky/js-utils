@@ -133,7 +133,7 @@ Covered by test case `abdikovati`.
  
 ### Declared but unused features
  
-The `@interslavic/conllu` type inventory covers UD specifications beyond current lexicon requirements. Unused types: `Abbr`, `Analyt`, `Polarity`, `Typo`, `Aspect=Iter`, `Mood=Cond`, `Tense=Imp`, `VerbForm=Conv`, `Number=Dual`/`Coll`/`Count`, `Animacy=Hum`/`Nhum`, `PronType=Art`/`Emp`/`Exc`/`Rcp`, `NumType=Sets`/`Range`, and adverb comparative degrees.
+The `@interslavic/conllu` type inventory covers UD specifications beyond current lexicon requirements. Unused types: `Abbr`, `Analyt`, `Polarity`, `Typo`, `Aspect=Iter`, `Tense=Imp`, `VerbForm=Conv`, `Number=Dual`/`Coll`/`Count`, `Animacy=Hum`/`Nhum`, `PronType=Art`/`Emp`/`Exc`/`Rcp`, `NumType=Sets`/`Range`, and adverb comparative degrees.
  
 Participle tags (`v.prap.`, `v.prpp.`, `v.pfap.`, `v.pfpp.`) map to `VerbForm=Part` with tense and voice. In primary inflection, verbs emit the active l-participle (`Voice=Act`), while `derive()` generates participles with `UPOS=VERB` and `VerbForm=Part`.
  
